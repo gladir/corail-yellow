@@ -13,12 +13,34 @@ Voici la liste des différents fichiers proposés dans Corail-Yellow :
 			<th>Description</th>
 		</tr>
 		<tr>
+			<td><b>acalc.py</b></td>
+			<td>Cette commande permet de lancer la calculatrice arithmétique.</td>
+		</tr>
+		<tr>
 			<td><b>gwbasic.py</b></td>
 			<td>Cette commande permet de lancer l'interpréteur GW-BASIC.</td>
 		</tr>
 </table>
 
 <h2>Utilisation</h2>
+
+<h3>acalc.py</h3>
+
+Évaluer une expression (les guillemets évitent que l'interpréteur de commandes interprète les caractères spéciaux) :
+
+```bash
+python3 acalc.py "(2+3)*4"
+```
+
+Choisir le format de sortie avec <code>/t:D</code>, <code>/t:B</code>, <code>/t:O</code>, <code>/t:X</code> ou <code>/t:A</code> (tous les formats) :
+
+```bash
+python3 acalc.py /t:X "200+55"
+```
+
+Les nombres peuvent être préfixés par <code>B</code> (binaire), <code>O</code> (octal) ou <code>X</code> (hexadécimal). Le résultat est arrondi à l'entier.
+
+<h3>gwbasic.py</h3>
 
 Lancer l'interpréteur :
 
